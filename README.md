@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hey, I'm Isaiah 👋
 
-<!--
-**Isaiah2am/Isaiah2am** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer Student | Frontend Enthusiast
 
-Here are some ideas to get you started:
+I'm a third-year Software Development student at **Mediacollege Amsterdam** 🇳🇱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building websites, experimenting with code and learning new technologies. Currently focused on improving my frontend skills and becoming a better developer.
+
+---
+
+### 💻 Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,git,github,vscode" />
+</p>
+
+### 🚀 What I'm Working On
+
+- 🌐 Building websites and web applications
+- 🎨 Improving my frontend development skills
+- 🐘 Learning more about PHP and backend development
+- 📚 Working on school and personal projects
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Isaiah2am&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Isaiah2am&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🌍 Find Me
+
+- 💼 [LinkedIn](https://linkedin.com/in/isaiah-koroma-a7b228)
+- 🖥️ [Portfolio](https://38708.hosts2.ma-cloud.nl/Isaiah_portfolio/)
+- 🐙 [GitHub](https://github.com/Isaiah2am)
+
+---
+
+*Always learning. Always building.* ✨
