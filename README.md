@@ -23,8 +23,6 @@ I enjoy building websites, experimenting with code and learning new technologies
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Isaiah2am&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Isaiah2am&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
